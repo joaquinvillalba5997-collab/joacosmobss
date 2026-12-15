@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="joacosmobs"
+version="1.0.0"
+displayName="Joaco's Mobs"
+authors="Joaco"
+description='''
+Mobs custom de Joaco. Incluye el Freezer Camel: un camello con los poderes de Freezer de Dragon Ball Z.
+'''
+
+[[dependencies.joacosmobs]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.joacosmobs]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
